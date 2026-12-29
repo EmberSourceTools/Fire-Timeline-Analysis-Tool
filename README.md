@@ -31,12 +31,10 @@ No installer or hosted account is required. The application is designed to run l
 **Timeline Visualization:** Example showing source-coded events, estimated time windows, and event duration ranges.
 
 <p align="center">
-  <a href="docs/TimelineChart" target="_blank">
     <img src="docs/TimelineChart"
          alt="Timeline Chart"
          width="850">
-  </a>
-</p>
+  </p>
 
 **Source Management:** Source records and associated information used to document the basis for timeline events.
 <p align="center">
