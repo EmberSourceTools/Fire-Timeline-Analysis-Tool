@@ -31,7 +31,7 @@ No installer or hosted account is required. The application is designed to run l
 **Timeline Visualization:** Example showing source-coded events, estimated time windows, and event duration ranges.
 
 <p align="center">
- <img src= "docs/TimelineChart.jpg"
+ <img src= "docs/timelinechart.jpg](docs/timelinechart.jpg)
        alt="Timeline Chart"
        width="850">
 </p>
