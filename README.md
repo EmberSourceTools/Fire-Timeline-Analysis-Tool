@@ -7,7 +7,7 @@ The **Fire Timeline Analysis Tool** is an offline, browser-based application des
 **Development Status:** Version 1.0.4 represents the initial public release of the Fire Timeline Analysis Tool. The application is under continued development, and user feedback is encouraged. Investigators should independently validate outputs before operational or evidentiary use.
 
 <p align="center">
-  <img src="docs/Timeline JPG.jpeg"
+  <img src="docs/Timeline logo.jpeg"
        alt="Timeline JPG"
        width="150">
 </p>
